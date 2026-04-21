@@ -1,0 +1,3 @@
+export interface User { uid?: string; username: string; email: string; photo?: string; isGuest: boolean; isAdmin?: boolean; }
+export interface ChatMessage { id: string; sender: 'user' | 'ai' | 'admin'; text: string; images?: string[]; audio?: string; video?: string; timestamp: Date; }
+export interface Contact { id: string; uid: string; name: string; phoneNumber?: string; email?: string; whatsapp?: string; createdAt: string; }
